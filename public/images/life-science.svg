@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect fill="#fef3c7" width="400" height="300"/>
+  <rect x="80" y="60" width="240" height="180" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="2"/>
+  <rect x="100" y="80" width="200" height="30" rx="4" fill="#f59e0b" opacity="0.3"/>
+  <rect x="100" y="120" width="180" height="20" rx="4" fill="#f59e0b" opacity="0.2"/>
+  <rect x="100" y="150" width="160" height="20" rx="4" fill="#f59e0b" opacity="0.2"/>
+  <rect x="100" y="180" width="140" height="20" rx="4" fill="#f59e0b" opacity="0.2"/>
+  <circle cx="200" cy="220" r="15" fill="#f59e0b"/>
+  <path d="M195 220 L200 225 L210 215" stroke="#fff" stroke-width="2" fill="none"/>
+  <text x="200" y="270" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="12">Life Science Research</text>
+</svg>

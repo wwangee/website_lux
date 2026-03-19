@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="body" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#16213e"/>
+    </linearGradient>
+    <linearGradient id="lens" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#4a5568"/>
+      <stop offset="50%" style="stop-color:#2d3748"/>
+      <stop offset="100%" style="stop-color:#1a202c"/>
+    </linearGradient>
+    <radialGradient id="sensor" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#0ea5e9"/>
+      <stop offset="50%" style="stop-color:#0284c7"/>
+      <stop offset="100%" style="stop-color:#0369a1"/>
+    </radialGradient>
+  </defs>
+  
+  <!-- Main body - Scientific CCD Camera -->
+  <rect x="40" y="60" width="320" height="180" rx="8" fill="url(#body)"/>
+  
+  <!-- Top panel with display -->
+  <rect x="55" y="75" width="290" height="35" rx="4" fill="#0f172a"/>
+  <rect x="65" y="82" width="80" height="20" rx="2" fill="#22c55e"/>
+  <text x="105" y="96" text-anchor="middle" fill="#000" font-family="monospace" font-size="10">2048×2048</text>
+  
+  <!-- Lens mount section -->
+  <rect x="140" y="120" width="120" height="80" rx="4" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+  
+  <!-- Lens ring -->
+  <circle cx="200" cy="160" r="35" fill="none" stroke="#64748b" stroke-width="3"/>
+  <circle cx="200" cy="160" r="28" fill="url(#lens)"/>
+  <circle cx="200" cy="160" r="18" fill="#0f172a"/>
+  <circle cx="200" cy="160" r="8" fill="url(#sensor)"/>
+  
+  <!-- Indicator lights -->
+  <circle cx="65" y="135" r="4" fill="#22c55e"/>
+  <circle cx="80" y="135" r="4" fill="#3b82f6"/>
+  
+  <!-- Interface ports -->
+  <rect x="55" y="210" width="30" height="15" rx="2" fill="#334155"/>
+  <rect x="95" y="210" width="30" height="15" rx="2" fill="#334155"/>
+  <rect x="280" y="210" width="60" height="15" rx="2" fill="#334155"/>
+  
+  <!-- Labels -->
+  <text x="340" y="85" text-anchor="end" fill="#94a3b8" font-family="Arial" font-size="9">SCMOS-2000</text>
+  <text x="340" y="100" text-anchor="end" fill="#64748b" font-family="Arial" font-size="8">Scientific Grade</text>
+  
+  <!-- Mounting holes -->
+  <circle cx="50" cy="70" r="3" fill="#0f172a" stroke="#334155"/>
+  <circle cx="350" cy="70" r="3" fill="#0f172a" stroke="#334155"/>
+  <circle cx="50" cy="230" r="3" fill="#0f172a" stroke="#334155"/>
+  <circle cx="350" cy="230" r="3" fill="#0f172a" stroke="#334155"/>
+</svg>

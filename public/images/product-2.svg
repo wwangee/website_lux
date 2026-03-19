@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="body2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e293b"/>
+      <stop offset="100%" style="stop-color:#0f172a"/>
+    </linearGradient>
+    <linearGradient id="lens2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#475569"/>
+      <stop offset="50%" style="stop-color:#1e293b"/>
+      <stop offset="100%" style="stop-color:#0f172a"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Compact body - SCMOS-500 -->
+  <rect x="70" y="80" width="260" height="140" rx="6" fill="url(#body2)"/>
+  
+  <!-- Top panel -->
+  <rect x="85" y="90" width="230" height="30" rx="3" fill="#0f172a"/>
+  <rect x="95" y="97" width="60" height="15" rx="2" fill="#22c55e"/>
+  <text x="125" y="107" text-anchor="middle" fill="#000" font-family="monospace" font-size="8">1280×1024</text>
+  
+  <!-- Compact lens mount -->
+  <rect x="150" y="130" width="100" height="60" rx="3" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+  <circle cx="200" cy="160" r="22" fill="none" stroke="#64748b" stroke-width="2"/>
+  <circle cx="200" cy="160" r="16" fill="url(#lens2)"/>
+  <circle cx="200" cy="160" r="8" fill="#0284c7"/>
+  
+  <!-- Mounting tabs -->
+  <rect x="55" y="110" width="20" height="25" rx="2" fill="#334155"/>
+  <rect x="325" y="110" width="20" height="25" rx="2" fill="#334155"/>
+  
+  <!-- LED -->
+  <circle cx="280" y="105" r="3" fill="#22c55e"/>
+  
+  <!-- USB port -->
+  <rect x="90" y="195" width="25" height="12" rx="2" fill="#334155"/>
+  
+  <!-- Labels -->
+  <text x="315" y="105" text-anchor="end" fill="#94a3b8" font-family="Arial" font-size="9">SCMOS-500</text>
+  <text x="315" y="120" text-anchor="end" fill="#64748b" font-family="Arial" font-size="8">Compact Module</text>
+  
+  <!-- Mounting holes -->
+  <circle cx="65" cy="122" r="2" fill="#0f172a"/>
+  <circle cx="65" cy="168" r="2" fill="#0f172a"/>
+  <circle cx="335" cy="122" r="2" fill="#0f172a"/>
+  <circle cx="335" cy="168" r="2" fill="#0f172a"/>
+</svg>
